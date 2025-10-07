@@ -19,22 +19,23 @@ List 3 things you expect the To-Do app to do correctly.
 ## 🐛 Reported Bugs  
 
 ### 🐞 BUG-001  
-**Title**: [Copy-paste GitHub Issue Title]  
-**GitHub Link**: [Paste Issue Link]  
-**Requirement Affected**: [e.g., Input Validation]  
-**Severity**: [High / Medium / Low]  
+**Title**: [Feature:Clearing Completed Tasks efficiently #1]  
+**GitHub Link**: [https://github.com/GAITURI/SoftwareTesting-Week1/issues/1#issue-3491185567]  
+**Requirement Affected**: [Completion, checkout and cleanup functionality]  
+**Severity**: [Medium — the app still works, but completed tasks clutter the UI]  
 **Summary**:  
-[1–2 sentences describing the bug and its impact.]
+[Completed tasks remain visible in the tasklist even after being marked as done, leading to a cluttered and confusing user interface]
+[This affects usability as distinguishing between completed and pending tasks is a challenge to users]
 
 ---
 
 ### 🐞 BUG-002  
-**Title**: [Copy-paste GitHub Issue Title]  
-**GitHub Link**: [Paste Issue Link]  
-**Requirement Affected**: [e.g., Data Persistence]  
-**Severity**: [High / Medium / Low]  
+**Title**: [Bug: "Add Task" button allows adding empty tasks #2]  
+**GitHub Link**: [https://github.com/GAITURI/SoftwareTesting-Week1/issues/2#issue-3491262699]  
+**Requirement Affected**: [Task creation and input validation]  
+**Severity**: [High]  
 **Summary**:  
-[1–2 sentences describing the bug and its impact.]
+[The "Add Task" button adds blank list items when clicked without typing anything in the input field. Reducing the app's usability, disorients user by displaying empty meaningless entries in the task list]
 
 ---
 
@@ -42,7 +43,13 @@ List 3 things you expect the To-Do app to do correctly.
 
 Answer briefly (1–2 paragraphs):
 
-- What was your testing approach?  
+- What was your testing approach? 
+I performed manual functional testing on the To-Do Tracker application.
+My approach was to verify how the AddTask feature behaves under different input conditions.
+I tested both valid and user inputs with text-typed and without typed-text
+The explarotary testing provided both bugs.
 - What did you find easy or difficult during the task?  
+The assignment was manageable
 - How confident are you now in identifying and reporting bugs?
+I am confident
 
