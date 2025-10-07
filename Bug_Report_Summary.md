@@ -1,18 +1,18 @@
 # 🐞 Bug Report Summary
 
 ## 🧾 Student Details  
-**Name**: [Your Full Name]  
-**Cohort**: [e.g., August 2024]  
-**Date**: [Submission Date]
+**Name**: [Mark Mwangi Gaituri]  
+**Cohort**: [September 2025]  
+**Date**: [10-9-2025]
 
 ---
 
 ## ✅ Expected Behaviors  
 List 3 things you expect the To-Do app to do correctly.
 
-1. [e.g., Tasks should not be added if input is empty]  
-2. [e.g., Tasks should remain after page reload]  
-3. [e.g., Clicking “Complete” should strike through the task]
+1. [A user should be able to "Add Tasks" when they type text into the input field.Its the app core function]  
+2. [When the user clicks on a task,it should toggle between completed and not completed. Allowing for visual tracking of the tasks]  
+3. [When all tasks are completed the "You have no tasks yet" should be visible.]
 
 ---
 
